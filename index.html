@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yardsperts Lawn Care | Dayton, Ohio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#111;
+    color:#fff;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url('hero-image.jpg');
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.logo{
+    font-size:4rem;
+    font-weight:bold;
+    color:#8DFF00;
+}
+
+.tagline{
+    font-size:1.6rem;
+    margin-top:15px;
+}
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:15px 30px;
+    background:#8DFF00;
+    color:#000;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#b5ff4a;
+}
+
+section{
+    padding:70px 10%;
+}
+
+h2{
+    color:#8DFF00;
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:15px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.service-card{
+    background:#1d1d1d;
+    padding:25px;
+    border-radius:12px;
+    border:1px solid #333;
+    text-align:center;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.quote-form{
+    max-width:700px;
+    margin:auto;
+}
+
+.quote-form input,
+.quote-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:8px;
+}
+
+.quote-form button{
+    width:100%;
+    padding:15px;
+    background:#8DFF00;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:8px;
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#000;
+}
+
+.social{
+    margin-top:20px;
+}
+
+.social a{
+    color:#8DFF00;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+.about{
+grid-template-columns:1fr;
+}
+.logo{
+font-size:2.8rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">YARDSPERTS</div>
+
+<h1>LAWN CARE</h1>
+
+<p class="tagline">
+We Don't Just Cut Grass, We Set The Standard.
+</p>
+
+<br>
+
+<a href="tel:5136233384" class="btn">📞 Call / Text Now</a>
+
+<a href="mailto:Saranasdad91@gmail.com?subject=Free Quote Request" class="btn">
+📧 Get Free Quote
+</a>
+
+</header>
+
+<section>
+
+<h2>About Yardsperts</h2>
+
+<div class="about">
+
+<img src="sean-bledsoe.jpg" alt="Sean Bledsoe">
+
+<div>
+
+<h3>Sean Bledsoe</h3>
+
+<p>
+Founder & Operator
+</p>
+
+<br>
+
+<p>
+At Yardsperts Lawn Care, we take pride in delivering reliable,
+professional, and high-quality lawn care services that keep your
+property looking its best all season long.
+</p>
+
+<br>
+
+<p>
+Established in 2026 and proudly serving Dayton, Ohio and surrounding
+areas.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="service-card">
+<h3>Lawn Mowing</h3>
+</div>
+
+<div class="service-card">
+<h3>Edging</h3>
+</div>
+
+<div class="service-card">
+<h3>String Trimming</h3>
+</div>
+
+<div class="service-card">
+<h3>Shrub Trimming</h3>
+</div>
+
+<div class="service-card">
+<h3>Yard Cleanups</h3>
+</div>
+
+<div class="service-card">
+<h3>Brush Removal</h3>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Our Work</h2>
+
+<div class="gallery">
+
+<img src="work1.jpg" alt="Lawn Care">
+<img src="work2.jpg" alt="Lawn Care">
+<img src="work3.jpg" alt="Lawn Care">
+<img src="work4.jpg" alt="Lawn Care">
+<img src="work5.jpg" alt="Lawn Care">
+<img src="truck-work.jpg" alt="Brush Removal">
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Request A Free Quote</h2>
+
+<form class="quote-form"
+action="mailto:Saranasdad91@gmail.com"
+method="post"
+enctype="text/plain">
+
+<input
+type="text"
+name="Name"
+placeholder="Full Name"
+required>
+
+<input
+type="tel"
+name="Phone"
+placeholder="Phone Number"
+required>
+
+<input
+type="text"
+name="Address"
+placeholder="Property Address">
+
+<textarea
+name="Message"
+rows="6"
+placeholder="Tell us about your project..."
+required></textarea>
+
+<button type="submit">
+Get My Free Quote
+</button>
+
+</form>
+
+<br><br>
+
+<div style="text-align:center;">
+
+<h3>Send Yard Photos</h3>
+
+<p>
+Email pictures directly to:
+</p>
+
+<br>
+
+<a href="mailto:Saranasdad91@gmail.com"
+class="btn">
+Upload Photos By Email
+</a>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2>Service Area</h2>
+
+<p>
+Dayton, Ohio and Surrounding Areas
+</p>
+
+<br>
+
+<h3>Contact Us</h3>
+
+<p>
+📞 513-623-3384
+</p>
+
+<p>
+📧 Saranasdad91@gmail.com
+</p>
+
+<div class="social">
+
+<p>Follow Us On Facebook</p>
+
+<br>
+
+<a href="https://www.facebook.com/profile.php?id=61590513904446"
+target="_blank">
+Visit Our Facebook Page
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Yardsperts Lawn Care
+</p>
+
+<p>
+Reliable. Professional. Dedicated To Making Your Yard The Best On The Block.
+</p>
+
+</footer>
+
+</body>
+</html>
